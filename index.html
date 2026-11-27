@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo de API - Rick & Morty</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Arial', sans-serif; }
+        body { background-color: #f0f4f8; padding: 2rem; max-width: 1200px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; color: #2d3748; }
+        button { background: #3182ce; color: white; border: none; padding: 0.8rem 1.5rem; 
+                 border-radius: 8px; font-size: 1rem; cursor: pointer; transition: 0.3s; }
+        button:hover { background: #2b6cb0; }
+        #contenedor { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+        .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 280px; object-fit: cover; }
+        .info { padding: 1rem; }
+        .info h3 { color: #2d3748; margin-bottom: 0.5rem; }
+        .info p { color: #4a5568; margin: 0.3rem 0; font-size: 0.95rem; }
+        .cargando { text-align: center; font-size: 1.2rem; color: #4a5568; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🚀 Consumo de API de Terceros</h1>
+        <p>Personajes de Rick & Morty — Consumiendo datos desde una API pública</p>
+        <br>
+        <button onclick="cargarPersonajes()">🔄 Cargar Personajes</button>
+    </header>
+
+    <div id="contenedor" class="cargando">Presiona el botón para cargar los datos...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
